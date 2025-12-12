@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Version A - Mal Estructurada</title>
+
+    <!-- JavaScript mal ubicado, bloqueante y sin defer -->
+    <script src="A.js"></script>
+
+    <!-- CSS mal enlazado (archivo separado pero sucio) -->
+    <link rel="stylesheet" href="A.css">
+</head>
+
+<body>
+
+<div class="header">
+<h1>Mi Sitio - Version A</h1>
+<p>Ejemplo con mala estructura del código</p>
+</div>
+
+<!-- Menú sin estructura semántica -->
+<div class="nav">
+<ul>
+<li><a>Inicio</a></li>
+<li><a>Acerca</a></li>
+<li><a>Servicios</a></li>
+<li><a>Contacto</a></li>
+</ul>
+</div>
+
+<!-- Contenido desordenado -->
+<div class="content">
+<div>
+<img src="https://www.hubspot.com/hubfs/media/heroimage.jpeg">
+<h2>Bienvenido</h2>
+<p>Este código no tiene semántica, usa muchos divs y mezcla los estilos.</p>
+<button id="btn1">Click</button>
+</div>
+
+<div>
+<h3>Servicios</h3>
+<p>Descripción sin usar article o section.</p>
+</div>
+
+<div>
+<h3>Contacto</h3>
+<form>
+<input type="text" placeholder="Nombre">
+<input type="email" placeholder="Correo">
+<button>Enviar</button>
+</form>
+</div>
+</div>
+
+<!-- Footer sin etiqueta semántica -->
+<div>
+<p>©2025 Version A</p>
+</div>
+
+</body>
+</html>

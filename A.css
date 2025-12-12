@@ -1,0 +1,57 @@
+/* CSS mal organizado, mezclado y repetitivo */
+
+body {
+    margin:0;
+    padding:0;
+    font-family: Arial;
+}
+
+/* Repetición innecesaria */
+body {
+    background:rgb(153, 28, 136);
+}
+
+/* Clases genéricas sin lógica */
+.header {
+    padding: 20px;
+    background: #d3c836;
+}
+
+.header h1 {
+    margin:0;
+    font-size: 28px;
+}
+
+/* Menú sin estructura responsiva */
+.nav ul {
+    list-style:none;
+}
+
+.nav ul li {
+    display:inline;
+    margin-right:10px;
+}
+
+/* Imágenes sin optimizar */
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* Botones sin consistencia */
+button {
+    background:black;
+    color:rgb(145, 47, 47);
+    padding:6px 12px;
+}
+
+/* Repetición del mismo estilo (mala práctica) */
+button {
+    border-radius:4px;
+}
+
+/* Footer sin clase definida */
+div {
+    /* Esto afecta TODOS los div */
+    margin-bottom:10px;
+}
